@@ -42,6 +42,10 @@ h6 {
   font-weight: 500;
 }
 
+#contact h2 {
+  color: #ffffff;
+}
+
 ::selection {
   background: var(--color-gleam-accent);
   color: #fff;

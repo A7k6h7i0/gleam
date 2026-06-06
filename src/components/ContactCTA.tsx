@@ -12,7 +12,7 @@ export default function ContactCTA() {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="mb-4 font-[family-name:var(--font-heading)] text-3xl font-medium !text-white md:text-4xl"
+          className="mb-4 font-[family-name:var(--font-heading)] text-3xl font-medium text-white md:text-4xl"
         >
           We love meeting new people. If you want to work with us send a message.
         </motion.h2>
