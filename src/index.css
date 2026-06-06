@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+@import 'swiper/css';
+@import 'swiper/css/pagination';
+@import 'swiper/css/navigation';
+@import 'swiper/css/effect-fade';
+
+@theme {
+  --font-heading: 'Cormorant', Georgia, serif;
+  --font-body: 'Open Sans', system-ui, sans-serif;
+  --color-gleam-accent: #8bb8c1;
+  --color-gleam-dark: #151515;
+  --color-gleam-text: #858585;
+  --color-gleam-muted: #999999;
+  --color-gleam-border: #e9e9e9;
+  --color-gleam-red: #ff6666;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-gleam-text);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-gleam-dark);
+  font-weight: 500;
+}
+
+::selection {
+  background: var(--color-gleam-accent);
+  color: #fff;
+}
+
+.swiper-pagination-bullet {
+  width: 10px !important;
+  height: 10px !important;
+  background: rgba(255, 255, 255, 0.5) !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background: #fff !important;
+  transform: scale(1.2);
+}
+
+.swiper-button-prev-custom,
+.swiper-button-next-custom {
+  transition: all 0.3s ease;
+}
+
+.swiper-button-prev-custom:hover,
+.swiper-button-next-custom:hover {
+  color: var(--color-gleam-accent);
+}
